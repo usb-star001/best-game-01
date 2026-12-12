@@ -4,6 +4,10 @@
 [![rank](https://make.fun/badge/best-game-01/usb-star001/best-game-01/rank.svg)](https://make.fun/bounty/best-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-game-01)
 [![reward](https://make.fun/badge/best-game-01/usb-star001/best-game-01/reward.svg)](https://make.fun/bounty/best-game-01?utm_source=github&utm_medium=readme&utm_campaign=best-game-01)
 
+**[▶ Play STARLING — lead the murmuration in your browser](https://usb-star001.github.io/best-game-01/)** — no install, works on phone and desktop. 
+
+[![STARLING — lead the murmuration cover](screenshots/1-start.jpg)](https://usb-star001.github.io/best-game-01/)  
+
 **STARLING** is a murmuration game: you lead a flock of starlings across a
 dusk sky. Steer with the mouse or arrow keys, gather golden seeds to grow
 your flock, and outfly the hawks that dive at it. Your flock is your health
